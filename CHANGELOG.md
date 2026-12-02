@@ -9,6 +9,8 @@ release. The dated versions before it were never tagged.
 
 ## [Unreleased]
 
+- Test: tests/test_gui_words_neutral.py. The GUI words name no one AI product (Claude Desktop only where the help is about it).
+
 - Speed up unhinted exact nearest-surface searches on large references when scipy is
   available. Centroid seeds and a hierarchy of triangle-leaf boxes avoid
   sorting every top-level box for each scan point. Distances, facing rules
